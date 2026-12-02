@@ -1,0 +1,49 @@
+{
+  "id": "8b7736ea-fbdb-4c5c-9b45-f38980e2dcc0",
+  "issued": "2026-12-02T16:32:02Z",
+  "provider": "https://www.ebooks.com/",
+  "encryption": {
+    "profile": "http://readium.org/lcp/profile-2.9",
+    "content_key": {
+      "encrypted_value": "aRL42993HYCp6rQHWkzPAihXTFgXjov+4N1u3y5qp7W0N5hfbvah6vhAneO5zNrTTdn2JYHiwjO4cshoLFEU+A==",
+      "algorithm": "http://www.w3.org/2001/04/xmlenc#aes256-cbc"
+    },
+    "user_key": {
+      "algorithm": "http://www.w3.org/2001/04/xmlenc#sha256",
+      "key_check": "1dpSe9WzkUxzs7TPvYu/UEHBEROvgl+X2b8RqkFkfZlVlSducdu3ohCMboNr6nnHpuBvx1eaYZUqPPp0LVcHNg==",
+      "text_hint": "Your Reading Key is in your Ebooks.com account dashboard - look for 'Reading Key' or 'LCP Passphrase'"
+    }
+  },
+  "links": [
+    {
+      "href": "https://lcp-storage.ebooks.com/347314720-16-d03dae3d-b5b0-4ead-85b1-39fbce554c33.epub?sha256=wUzVdixMyPNIWjK%2FSC46A20zCGmy19YPkJOPxsu3cRM%3D",
+      "rel": "publication",
+      "title": "The_Great_Age_of_Storytelling.epub",
+      "type": "application/epub+zip",
+      "length": 7356105,
+      "hash": "wUzVdixMyPNIWjK/SC46A20zCGmy19YPkJOPxsu3cRM="
+    },
+    {
+      "href": "https://license.ebooks.com/v1/lcp/licenses/8b7736ea-fbdb-4c5c-9b45-f38980e2dcc0/status",
+      "rel": "status",
+      "type": "application/vnd.readium.license.status.v1.0+json"
+    },
+    {
+      "href": "https://license.ebooks.com/v1/lcp/licenses/8b7736ea-fbdb-4c5c-9b45-f38980e2dcc0/hint",
+      "rel": "hint",
+      "type": "text/html"
+    }
+  ],
+  "rights": {
+    "print": 0,
+    "copy": 0
+  },
+  "user": {
+    "id": "2743187"
+  },
+  "signature": {
+    "algorithm": "http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha256",
+    "certificate": "MIIDLjCCAhagAwIBAgIJAPHCFonjA2Z4MA0GCSqGSIb3DQEBCwUAMEIxEzARBgNVBAoTCmVkcmxhYi5vcmcxFzAVBgNVBAsTDmVkcmxhYi5vcmcgTENQMRIwEAYDVQQDEwlFRFJMYWIgQ0EwHhcNMjUwODIxMTMwMjM1WhcNMjcwODIxMjM1OTU5WjBSMRMwEQYDVQQKEwplZHJsYWIub3JnMSYwJAYDVQQLEx1SZWFkaXVtIExDUCBMaWNlbnNlIFByb3ZpZGVyczETMBEGA1UEAxMKZWJvb2tzLmNvbTCBmzAQBgcqhkjOPQIBBgUrgQQAIwOBhgAEAL8z9GQ8LCUn1r/fBVrVrnQmH5NesaXV9RsiOkK02V84LXp9WEBLnRRMA9dR1PlTbLT6BIqT5aCai5DpXJxGfEeVAHnAaQ6JqvscE9YoTikQyu2tVXb6kg0Sl7anZy+onYZaan+2L3jAaMQYASH4mgwxsLHbdHpWcO9+cgcFSyB/KZIVo4GeMIGbMB8GA1UdIwQYMBaAFNxc/JPkH5/usLrqUgsrylJc4MmHMB0GA1UdDgQWBBQlXevYsW/RvUmz8MHTkTvt69+ABDAOBgNVHQ8BAf8EBAMCB4AwCQYDVR0TBAIwADA+BgNVHR8ENzA1MDOgMaAvhi1odHRwOi8vY3JsLmVkcmxhYi50ZWxlc2VjLmRlL3JsL0VEUkxhYl9DQS5jcmwwDQYJKoZIhvcNAQELBQADggEBABtPAT99d4IhzHzxv6KeaqSS9O6635BGuNT+UyuE3jH96W8fuSZGi48zZJsFaYR3A9MtIo/OlODpgG872l4tfQQQClhCX4P4kJMOCABM9y1zCqac3fLkwDLDVq8G7sZcy9NrfvKhh4GDtw+TV7G7uKnJ1tGyxuEI5uT3vTto0NldTVt284lT9S/vJcYCOJe/B5jFoUHuLHVPWCn2cE4f2wqhotDj44a7QpGAqQV3++yuKs1G9NeHhbHTK5x24nCrq/Gm2ymV4N7/YecIaBOKo74C9xDp5nK1IWhCv8tMqzasigpuvfZD/WtGQVuzryAWRMF5TDqXGDKF0zWJDHmGLqk=",
+    "value": "AcyjcZ9YYTR1i9Ecidvlhkax6kppTHvjwDo1FAtIn1rInbSE+3ZT82fm2mtNOwxteqe3LN66ucOuMxmUMeQkmqnBAZUye/NbG5cr7J8RLXcxYxa2ExH0zVkgg0qnJqA28F/1o+rY4IwdQFjqs1zxm6WDS8c/6ZL5GhMdkzN+xgMXZU1T"
+  }
+}
